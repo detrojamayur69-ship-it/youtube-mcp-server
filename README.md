@@ -1,10 +1,24 @@
 # youtube-mcp-server
 
-## About
 YouTube MCP Server
 
-## Description
-A project to work with YouTube using MCP.
+## About
+
+This project connects YouTube API with MCP tools.
+
+## Features
+
+- YouTube API integration
+- Video information
+- Channel information
+- YouTube automation
+
+## Files
+
+- index.js
+- package.json
+- server.py
 
 ## Author
-Mayur Detroja
+
+Detroja Mayur
