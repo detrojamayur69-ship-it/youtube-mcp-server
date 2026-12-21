@@ -4,6 +4,6 @@
   "description": "YouTube MCP Server",
   "type": "module",
   "scripts": {
-    "start": "node index.js""node index.js" 
+    "start": "node index.js" 
   }
 }
