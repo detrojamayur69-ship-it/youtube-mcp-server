@@ -11,7 +11,7 @@ server.tool(
   "youtube_info",
   "Get basic YouTube channel information",
   {},
-  async () => ({
+  () => ({
     content: [
       {
         type: "text",
@@ -23,3 +23,4 @@ server.tool(
 
 const transport = new StdioServerTransport();
 await server.connect(transport);
+
